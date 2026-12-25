@@ -10,6 +10,8 @@
 name                = "updance-festival"
 compatibility_date  = "2026-06-17"
 main                = "./worker/index.js"
+# mantém, a cada publicação, as variáveis criadas só no painel (ex.: MAIL_FROM)
+keep_vars           = true
 
 [assets]
 directory          = "dist"
@@ -35,8 +37,9 @@ PBKDF2_ITERACOES = "100000"
 
 [[d1_databases]]
 binding        = "DB"
+# banco próprio do festival; não usar o id do updance_db, que é o da academy
 database_name  = "updance-festival_db"
-database_id    = "191b7031-3739-449b-9d19-ba12c3c12b25"
+database_id    = "0f27916e-94e5-471a-a408-3588dc65d845"
 # Sem migrações: o esquema completo está em schema.sql (executar uma vez no Console do D1).
 
 # Áudios (bucket privado — nunca ativar r2.dev). Criar em: R2 Object Storage → Create bucket.
