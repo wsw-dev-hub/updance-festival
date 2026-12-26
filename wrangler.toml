@@ -12,6 +12,8 @@ compatibility_date  = "2026-06-17"
 main                = "./worker/index.js"
 # mantém, a cada publicação, as variáveis criadas só no painel (ex.: MAIL_FROM)
 keep_vars           = true
+# só a versão publicada tem endereço; sem esta linha, cada publicação pode religar os das antigas
+preview_urls        = false
 
 [assets]
 directory          = "dist"
